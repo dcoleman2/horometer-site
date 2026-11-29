@@ -20,3 +20,7 @@ a { color: var(--accent); }
 .card { background: var(--card); border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule);
          color: var(--muted); font-size: 14px; }
+
+/* Apple's badge, unmodified: 40px tall with clear space around it. */
+.store-badge { display: inline-block; margin: 8px 0; line-height: 0; }
+.store-badge img { height: 40px; width: auto; }
