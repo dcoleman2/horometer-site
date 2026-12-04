@@ -1,5 +1,6 @@
 {%- assign here = page.url -%}
 <nav class="site-nav" aria-label="Sections">
   <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>Home</a>
+  <a href="{{ '/file-formats/' | relative_url }}"{% if here == '/file-formats/' %} aria-current="page"{% endif %}>File formats</a>
   <a href="{{ '/privacy/' | relative_url }}"{% if here == '/privacy/' %} aria-current="page"{% endif %}>Privacy</a>
 </nav>
