@@ -42,3 +42,4 @@ code { font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
        background: var(--card); border-radius: 4px; padding: 1px 4px; }
 pre { background: var(--card); border-radius: 10px; padding: 12px 14px; overflow-x: auto; }
 pre code { background: none; padding: 0; }
+.name-note { font-size: 15px; margin: 4px 0 12px; }
