@@ -1,0 +1,10 @@
+# Built by GitHub Pages (Jekyll). Each page is an index.html or index.md in its own
+# folder, wrapped in _layouts/default.html, which holds the header, navigation and
+# footer shared by every page.
+title: Horometer Support
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude:
+  - README.md
