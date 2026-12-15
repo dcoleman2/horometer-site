@@ -15,5 +15,13 @@ Everything Horometer does, area by area. Each page covers iPhone and Mac togethe
 - **[Entries and History]({{ '/features/entries/' | relative_url }})**: every entry by
   day; adding time you forgot, adjusting, moving, voiding and restoring entries.
 
-More pages are on the way: Reports, Manage (clients and projects), iCloud sync,
-Settings and Horometer Pro.
+- **[Reports]({{ '/features/reports/' | relative_url }})**: billed and actual hours by
+  client and project, how rounding works, and sharing a report.
+- **[Manage clients and projects]({{ '/features/manage/' | relative_url }})**: adding,
+  editing, billable or not, favourites, colours, deleting and importing.
+- **[iCloud sync]({{ '/features/sync/' | relative_url }})**: what syncs, the sync status,
+  and timing.
+- **[Settings]({{ '/features/settings/' | relative_url }})**: every setting on iPhone and
+  Mac.
+- **[Horometer Pro]({{ '/features/pro/' | relative_url }})**: what it adds, the free trial,
+  and restoring a purchase.
