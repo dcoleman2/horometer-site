@@ -88,7 +88,8 @@ Horometer Pro, bought once, unlocks on both devices with the same Apple Account.
 
 - Horometer has no window: it's the timer icon <img class="menubar-icon" src="{{ '/menubar-icon.png' | relative_url }}" alt="Horometer's menu-bar icon" width="36" height="25"> in the menu bar. Click it to open the
   panel, and click anywhere else to close it.
-- **Right-click** the icon for **Settings**, **About** and **Quit**.
+- **Right-click** the icon for **Settings**, **About**, **Horometer Help** (this site) and
+  **Quit**.
 - To have it ready every day, turn on **Open Horometer when you log in** in
   Settings → Startup.
 
