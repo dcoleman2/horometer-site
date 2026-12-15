@@ -50,8 +50,9 @@ Didn't start the timer? Add the time afterwards:
   and tap **+**.
 - **On Mac:** open the **Entries** tab and click **+**.
 
-Choose the project, the start and end times, and add a note if you like. The entry is
-marked as manually entered.
+Choose the project, the date and the time range, and write a short note saying what the
+time was for (a note is required here). The entry is marked as manually entered. More in
+[Entries and History]({{ '/features/entries/' | relative_url }}).
 
 To fix an entry's time, tap it in History on iPhone, or select it in Entries on Mac and
 click **Adjust**. Horometer saves the change as a correction, so the original is always
