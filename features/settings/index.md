@@ -10,8 +10,9 @@ description: Every Horometer setting on iPhone and Mac.
 - **On Mac:** open the **Settings** tab in the panel, or right-click the menu-bar icon and
   choose **Settings**.
 
-Settings are kept **on each device** and don't sync, so set them on your iPhone and your
-Mac.
+**Rounding** and **week start** sync between your devices from version 1.0.3, so you set
+them once. The theme and the Mac's startup setting stay on each device. See
+[what syncs]({{ '/features/sync/#what-syncs' | relative_url }}).
 
 ## iCloud
 
@@ -35,14 +36,15 @@ may ask you to allow it in **System Settings → General → Login Items**.
 - **Rounding Method:** **Round Up** (always bill more time), **Round to Nearest**, or
   **Round Down** (always bill less time).
 
-Rounding applies to each project's total for each day. See
+Rounding syncs between your devices from 1.0.3, so your iPhone and Mac bill the same.
+It applies to each project's total for each day. See
 [how rounding works]({{ '/features/reports/#how-rounding-works' | relative_url }}). The
 increment also sets the step size when you adjust an entry.
 
 ## Reports
 
 **Week Starts On** decides which days **This Week** and **Last Week** cover in Reports. By
-default it follows your region.
+default it follows your region. Syncs between your devices from 1.0.3.
 
 ## Horometer Pro
 

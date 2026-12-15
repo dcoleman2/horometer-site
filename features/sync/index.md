@@ -19,9 +19,15 @@ There's nothing to set up in Horometer. On each device, sign in to iCloud with t
 **Synced:** clients, projects, time entries (with their notes, corrections and voids),
 favourites, and a running timer.
 
-**Not synced:** [Settings]({{ '/features/settings/' | relative_url }}), such as rounding,
-theme and week start. Set them on each device. If your iPhone and Mac round differently,
-their reports will differ too.
+**Billing settings, from version 1.0.3:** the **rounding increment**, **rounding method**
+and **week start** sync too, so your iPhone and Mac always report the same hours. Change
+one on either device and the other follows. When you first update, the first device to
+open the new version shares its settings and your other devices adopt them, so check
+your rounding afterwards. In earlier versions, set them on each device.
+
+**Not synced:** the **theme** (so you can use Dark on your Mac and System on your
+iPhone, say), and **Open Horometer when you log in** on Mac. See
+[Settings]({{ '/features/settings/' | relative_url }}).
 
 ## Checking the sync status
 
