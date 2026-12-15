@@ -44,3 +44,6 @@ pre { background: var(--card); border-radius: 10px; padding: 12px 14px; overflow
 pre code { background: none; padding: 0; }
 .name-note { font-size: 15px; margin: 4px 0 12px; }
 main img { max-width: 100%; height: auto; border-radius: 10px; }
+/* A crop of the real menu bar, so it matches what people see (not an emoji). */
+main img.menubar-icon { height: 1.45em; width: auto; vertical-align: middle;
+                        border-radius: 6px; margin: 0 2px; }
