@@ -53,5 +53,9 @@ get Pro or **Restore Purchases**. See [Horometer Pro]({{ '/features/pro/' | rela
 
 ## About
 
-The **version** of Horometer you're running, for example *1.0.1 (101)*. Include it when
+The **version** of Horometer you're running, for example *1.0.2 (114)*. Include it when
 you [ask for help](mailto:horometer@slateworklabs.com).
+
+**Help & Support** opens this site, and **Privacy Policy** opens the
+[privacy policy]({{ '/privacy/' | relative_url }}). On Mac, **Horometer Help** in the
+menu-bar icon's right-click menu opens this site too.
